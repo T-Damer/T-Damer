@@ -93,11 +93,11 @@
   <summary>Recent GitHub Activity</summary>
   
 <!--RECENT_ACTIVITY:start-->
-1. ✌️ Released [MiniMed 0.6.133](https://github.com/T-Damer/MiniMed/releases/tag/v0.6.133) in [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
-2. ⬆️ Pushed undefined commit(s) to [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
-3. ✌️ Released [MiniMed 0.6.132](https://github.com/T-Damer/MiniMed/releases/tag/v0.6.132) in [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
+1. ⬆️ Pushed undefined commit(s) to [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
+2. ⭐ Starred [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp)<br>
+3. ✌️ Released [MiniMed 0.6.134](https://github.com/T-Damer/MiniMed/releases/tag/v0.6.134) in [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
 4. ⬆️ Pushed undefined commit(s) to [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
-5. ⭐ Starred [openwrt-xiaomi/xmir-patcher](https://github.com/openwrt-xiaomi/xmir-patcher)<br>
+5. ✌️ Released [MiniMed 0.6.133](https://github.com/T-Damer/MiniMed/releases/tag/v0.6.133) in [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </details>
