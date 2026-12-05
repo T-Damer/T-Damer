@@ -94,10 +94,10 @@
   
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
-2. ⬆️ Pushed undefined commit(s) to [T-Damer/elton-reader](https://github.com/T-Damer/elton-reader)<br>
-3. ✌️ Released [MiniMed 0.6.153](https://github.com/T-Damer/MiniMed/releases/tag/v0.6.153) in [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
-4. ⬆️ Pushed undefined commit(s) to [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
-5. ⬆️ Pushed undefined commit(s) to [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
+2. ⬆️ Pushed undefined commit(s) to [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
+3. ✌️ Released [MiniMed 0.6.154](https://github.com/T-Damer/MiniMed/releases/tag/v0.6.154) in [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
+4. ✌️ Released [MiniMed — клинические схемы и справочник препаратов, 05.12.2026](https://github.com/T-Damer/MiniMed/releases/tag/clinical-briefings-2026.12.05) in [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
+5. ⭐ Starred [mamcjr/BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </details>
