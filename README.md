@@ -93,9 +93,9 @@
   <summary>Recent GitHub Activity</summary>
   
 <!--RECENT_ACTIVITY:start-->
-1. ✌️ Released [MiniMed 0.6.187](https://github.com/T-Damer/MiniMed/releases/tag/v0.6.187) in [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
-2. ✌️ Released [MiniMed 0.6.186](https://github.com/T-Damer/MiniMed/releases/tag/v0.6.186) in [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
-3. ⬆️ Pushed undefined commit(s) to [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
+1. ✌️ Released [MiniMed 0.6.188](https://github.com/T-Damer/MiniMed/releases/tag/v0.6.188) in [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
+2. ✌️ Released [MiniMed 0.6.187](https://github.com/T-Damer/MiniMed/releases/tag/v0.6.187) in [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
+3. ✌️ Released [MiniMed 0.6.186](https://github.com/T-Damer/MiniMed/releases/tag/v0.6.186) in [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
 4. ⬆️ Pushed undefined commit(s) to [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
 5. ⬆️ Pushed undefined commit(s) to [T-Damer/MiniMed](https://github.com/T-Damer/MiniMed)<br>
 <!--RECENT_ACTIVITY:end-->
